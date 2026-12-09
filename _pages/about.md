@@ -8,8 +8,13 @@ redirect_from:
   - /about.html
 ---
 <div class="notice--info" markdown="1">
-**New: [ControlLib](https://anandgokhale.github.io/ControlLib/)**, a library of formally verified control theory in Lean 4.
-Control theory guarantees are what we rely on to trust safety-critical systems, yet the proofs behind them live in papers and textbooks, where subtle errors and unstated assumptions can go unnoticed. ControlLib makes these results machine-checked, so researchers can build on them with certainty, and so that proofs produced by people or AI can be verified rather than taken on faith. [Project page](https://anandgokhale.github.io/ControlLib/) · [GitHub](https://github.com/AnandGokhale/ControlLib). Contributions welcome!
+#### ControlLib: formally verified control theory in Lean 4
+
+Control theory guarantees are what we rely on to trust safety-critical systems, yet the proofs behind them live in papers and textbooks, where subtle errors and unstated assumptions can go unnoticed.
+
+[ControlLib](https://anandgokhale.github.io/ControlLib/) makes these results **machine-checked**, so researchers can build on them with certainty, and so that proofs produced by people or AI can be verified rather than taken on faith. Contributions welcome!
+
+[Project page](https://anandgokhale.github.io/ControlLib/){: .btn .btn--info} [GitHub](https://github.com/AnandGokhale/ControlLib){: .btn .btn--inverse}
 </div>
 
 - I am a PhD candidate at the University of California in the Department of Mechanical Engineering. I am advised by [Prof. Francesco Bullo](https://fbullo.github.io/). My primary interest lies in studying multiagent systems, especially their applications in Machine Learning, Distributed Optimization, and Game Theory. Additionally, I am keen on exploring mixed human-AI teams, aiming to understand how humans and AI can collaborate effectively, leveraging each other's strengths.
