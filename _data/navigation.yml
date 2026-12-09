@@ -3,6 +3,9 @@ main:
   - title: "Publications"
     url: /publications/
 
+  - title: "ControlLib"
+    url: https://anandgokhale.github.io/ControlLib/
+
 #  - title: "Talks"
 #    url: /talks/    
 
